@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semana Santa en Guatemala: Historia, Evolución y Tradiciones</title>
+      <link rel="stylesheet" href="index.js">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:400,700&display=swap">
+    <audio id="musica" src="music/InShot_20260102_215920380.mp3" autoplay></audio>
+<button class="boton-musica" id="botonMusica">▶ Reproducir Marcha</button>
+<script>
+  const boton = document.getElementById('botonMusica');
+  const musica = document.getElementById('musica');
+  let reproduciendo = false;
+
+  boton.addEventListener('click', () => {
+    if (!reproduciendo) {
+      musica.play();
+      boton.textContent = '⏸ Pausar Marcha';
+      reproduciendo = true;
+    } else {
+      musica.pause();
+      boton.textContent = '▶ Reproducir Marcha';
+      reproduciendo = false;
+    }
+  });
+</script>
+    <style>
+        /* Estilos CSS */
+        body {
+            font-family: 'Roboto', serif;
+            margin: 0;
+            padding: 0;
+            background-image: url('https://www.soy502.com/sites/default/files/styles/full_node/public/2023/Abr/08/andas-mas-grandes-procesiones-guatemala-andas-procesiones-semana-santa.jpg'); /* Reemplaza con la URL de tu imagen */
+            background-size: cover; /* Para que la imagen cubra todo el fondo */
+            background-repeat: no-repeat; /* Para que la imagen no se repita */
+            background-attachment: fixed; /* Para que la imagen se quede fija al hacer scroll */
+            background-position: center center; /* Para centrar la imagen */
+            background-color: #ffffff; /* Morado */
+            color: #ffffff; /* Gris oscuro */
+            line-height: 1.6;
+        }
+
+        .container {
+            width: 80%;
+            margin: auto;
+            padding: 20px;
+            background-color: rgba(214, 47, 200, 0.8); /* Fondo blanco semitransparente para el contenido */
+        }
+
+        h1, h2 {
+            color: #ffffff; /* Marrón */
+            text-align: center;
+            margin-bottom: 20px;
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2); /* Sombra sutil */
+        }
+
+        .seccion {
+            margin-bottom: 20px;
+            padding: 20px;
+            border-radius: 10px;
+            background-color: rgba(255, 255, 255, 0.2); /* Fondo blanco semitransparente */
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.2); /* Sombra */
+        }
+
+        .seccion img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin: 10px auto;
+            border-radius: 5px;
+            box-shadow: 0 0 5px rgba(0, 0, 0, 0.3); /* Sombra */
+        }
+
+        #mimusicButton {
+            position: fixed;
+            bottom: 10px;
+            left: 10px;
+            width: 20px;
+            height: 50px;
+            background-image: url('img/diseno-icono-boton-reproduccion-pausa-simbolo-reproductor-video-aplicaciones-web_833641-318.jpg'); /* Reemplaza con la URL de tu imagen */
+            background-size: cover;
+            cursor: pointer;
+            z-index: 1000; /* Asegura que el botón esté siempre visible */
+        }
+        .boton-musica {
+    background: linear-gradient(145deg, #800080, #e70bca);
+    color: white;
+    border: none;
+    padding: 11px 20px;
+    font-size: 18px;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+  }
+
+  .boton-musica:hover {
+    background: linear-gradient(145deg, #a020f0, #dc08f0);
+    transform: scale(1.1);
+  }
+
+  audio {
+    display: none; /* ocultamos el reproductor nativo */
+  }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Semana Santa en Guatemala: Historia, Evolución y Tradiciones</h1>
+
+        <section class="seccion">
+            <h2>Evolución de las Procesiones en Guatemala (Siglo XX - 2025)</h2>
+            <p>Las procesiones en Guatemala tienen sus raíces en la época colonial, con la llegada de los españoles y la introducción del catolicismo. Se considera que una de las primeras procesiones fue la de la Virgen de la Merced en Santiago de los Caballeros (Antigua Guatemala) en el siglo XVI, realizada para pedir protección contra terremotos y erupciones volcánicas. Otra procesión temprana fue la del Santo Entierro, que representaba el entierro de Cristo y se realizaba el Viernes Santo.</p>
+            <img src="img/Santo-Entierro-Santo-Domingo-1.jpg" alt="">
+        </section>
+
+        <section class="seccion">
+            <h2>Evolución en el Siglo XX (1900-2000)</h2>
+            <p>Durante el siglo XX, las procesiones en Guatemala experimentaron cambios significativos. En las primeras décadas, se caracterizaron por su solemnidad y recogimiento, con la participación de cofradías y hermandades que organizaban los cortejos procesionales. Se incorporaron bandas de música que interpretaban marchas fúnebres y se utilizaron adornos más elaborados en las andas (plataformas) que llevaban las imágenes. En la década de 1980, durante el conflicto armado interno, las procesiones se convirtieron en un espacio de expresión y resistencia pacífica, donde los fieles rezaban por la paz y la reconciliación.</p>
+            <img src="img/Procesiones-que-salen-de-la-zona-1-de-la-ciudad-de-guatemala.jpg" alt="">
+        </section>
+
+        <section class="seccion">
+            <h2>Evolución en el Siglo XXI (2001-2025)</h2>
+            <p>En el siglo XXI, las procesiones han continuado evolucionando y adaptándose a los nuevos tiempos. Se ha incrementado la participación de jóvenes y mujeres en las hermandades, y se han incorporado nuevas tecnologías, como transmisiones en vivo por internet y redes sociales, que permiten a personas de todo el mundo seguir los cortejos procesionales. Además, se ha promovido la conservación del patrimonio cultural y religioso asociado a las procesiones, como la elaboración de alfombras de aserrín y la interpretación de marchas fúnebres tradicionales.</p>
+            <img src="img/procesion-jesus-en-guatemala-1140x570.jpg" alt="">
+        </section>
+
+        <section class="seccion">
+            <h2>Iglesias de Antigua Guatemala y el Terremoto de 1976</h2>
+            <p>El terremoto del 4 de febrero de 1976 causó graves daños en las iglesias de Antigua Guatemala, muchas de las cuales quedaron en ruinas. Algunas imágenes religiosas fueron trasladadas a la Nueva Guatemala de la Asunción (Ciudad de Guatemala) para su protección. Entre las iglesias más afectadas se encuentran la Catedral de San José, la iglesia de la Compañía de Jesús y la iglesia de San Francisco. A pesar de los daños, muchas de estas iglesias han sido restauradas y siguen siendo importantes centros de culto y peregrinación.</p>
+            <img src="img/60961fc6-26f9-4a04-9b1c-5442f2240522.webp" alt="">
+        </section>
+
+        <section class="seccion">
+            <h2>Traslado de Imágenes a la Ciudad de Guatemala</h2>
+            <p>Después del terremoto de 1976, varias imágenes religiosas de Antigua Guatemala fueron trasladadas a la Ciudad de Guatemala para su resguardo y restauración. Entre ellas se encontraban imágenes de la Catedral de San José, como el Cristo Sepultado y la Virgen de los Dolores. El traslado se realizó en los meses siguientes al terremoto, con el apoyo de la Iglesia Católica y el gobierno de Guatemala. Algunas de estas imágenes fueron restauradas en talleres especializados y luego devueltas a Antigua Guatemala, mientras que otras permanecieron en la Ciudad de Guatemala por razones de seguridad y conservación.</p>
+            <img src="img/Afiche-Jesús-de-la-Merced-1957.jpg" alt="">
+        </section>
+
+        <section class="seccion">
+            <h2>Restauración de Imágenes </h2>
+            <p>Después del terremoto de 1976, varias imágenes religiosas de Antigua Guatemala fueron dañadas y requirieron restauración. Una de las imágenes más emblemáticas que fue restaurada es el Cristo Sepultado de la Catedral de San José, que sufrió daños en su estructura y policromía. La restauración fue realizada por expertos en conservación y restauración de bienes culturales, quienes utilizaron técnicas especializadas para devolverle su aspecto original. Otra imagen que fue restaurada es la Virgen de los Dolores, que también sufrió daños en su policromía y vestimenta.</p>
+            <img src="img/Solicitud-para-restauracion-de-una-imagen.jpg" alt="">
+        </section>
+
+        <section class="seccion">
+            <h2>Evolución de las Marchas Fúnebres y Discos de Acetato</h2>
+            <p>Las marchas fúnebres en Guatemala tienen raíces en la época colonial y se han transmitido oralmente y por escrito. En el pasado, las marchas eran escritas mediante silbidos, que los maestros interpretaban y estructuraban. Con la llegada de la tecnología, se empezaron a grabar en discos de acetato, permitiendo su difusión y conservación. Hoy en día, las marchas fúnebres son una parte esencial de las procesiones de Semana Santa, creando un ambiente solemne y emotivo[[1](), [2]()].</p>
+            <img src="img/Venta-de-coleccion-de-Marchas-Funebres-de-antano-1-1.jpg" alt="">
+        </section>
+
+        <section class="seccion">
+            <h2>Evolución de las Andas Procesionales</h2>
+            <p>Las andas procesionales han evolucionado significativamente a lo largo del tiempo. Inicialmente, las andas eran sencillas plataformas de madera cargadas por pocas personas. En las primeras procesiones, las andas tenían pocos brazos, alrededor de 40 a 60, y eran llevadas por un número limitado de cargadores. Con el tiempo, se hicieron más elaboradas, incorporando más brazos para aumentar el número de cargadores y permitir la inclusión de adornos más pesados. Los primeros muebles de 100 brazos evolucionaron a 120 brazos en la década de 1980, marcando un hito en la evolución de las andas procesionales. Algunas andas han llegado a tener hasta 140 brazos o más. Esta evolución refleja el deseo de honrar las imágenes religiosas con estructuras cada vez más impresionantes.</p>
+            <img src="img/Andas-de-Jesús-del-Consuelo-1.jpg" alt="">
+        </section>
+
+        <section class="seccion">
+            <h2>Implementación de Horquillas de Metal</h2>
+            <p>Las horquillas de metal se implementaron para facilitar el transporte de las andas y distribuir el peso de manera más uniforme. No se puede precisar un año exacto de inicio, pero su uso se popularizó a medida que las andas se hicieron más grandes y pesadas. Las primeras horquillas eran sencillas y funcionales, pero con el tiempo se hicieron más elaboradas, incorporando diseños ornamentales y materiales de alta calidad. La introducción de las horquillas de metal permitió aumentar el tamaño y el peso de las andas, mejorando la experiencia visual de las procesiones.</p>
+            <img src="img/be1693ec01b4bd31993eb9c3af2743f6.jpg" alt="">
+        </section>
+
+        <section class="seccion">
+            <h2>Evolución de los Turnos</h2>
+            <p>Los turnos han evolucionado desde simples hojas de papel hasta diseños más elaborados en papel duro. Inicialmente, los turnos contenían información básica sobre el horario y el recorrido de la procesión. Con el tiempo, se añadieron elementos decorativos, imágenes religiosas y detalles sobre la hermandad. El diseño actual del turno es una hoja de papel duro con información detallada y un diseño atractivo, que se ha convertido en un objeto de colección para muchos devotos.</p>
+            <img src="img/historia-de-las-procesiones-en-guatemala-origen-turnos.jpg" alt="">
+        </section>
+
+        <section class="seccion">
+            <h2>Evolución de la Cartulina del Turno</h2>
+            <p>La cartulina del turno ha evolucionado desde simples hojas de papel hasta diseños más elaborados en papel duro. Inicialmente, los turnos contenían información básica sobre el horario y el recorrido de la procesión. Con el tiempo, se añadieron elementos decorativos, imágenes religiosas y detalles sobre la hermandad. El diseño actual del turno es una hoja de papel duro con información detallada y un diseño atractivo, que se ha convertido en un objeto de colección para muchos devotos.</p>
+            <img src="img/Cómo-son-las-procesiones-de-Semana-Santa-en-Guatemala-01.jpg" alt="">
+        </section>
+
+        <section class="seccion">
+            <h2>Vestimentas de las Hermandades</h2>
+            <p>Las vestimentas de las hermandades varían según la iglesia y la tradición. La Hermandad de la Recolección usa capas blancas, mientras que la Hermandad del Calvario utiliza túnicas negras. La Hermandad de Candelaria tiene vestimentas distintivas que reflejan su historia y devoción. Los Caballeros del Cristo del Amor (Hermandad del Templo de Santo Domingo) visten túnicas moradas y negras, simbolizando luto y penitencia. En Antigua Guatemala, las vestimentas suelen ser más coloridas y ornamentadas, reflejando la riqueza cultural de la región[[14]()].</p>
+            <img src="img/cucuruchos-guatemala-00.webp" alt="">
+        </section>
+
+        <section class="seccion">
+            <h2>Alfombras y Pirotecnia</h2>
+            <p>Las alfombras son una parte integral de las procesiones de Semana Santa en Guatemala. Se elaboran con aserrín teñido de colores vibrantes, flores, frutas y otros materiales orgánicos. Los diseños representan escenas bíblicas, símbolos religiosos y motivos florales. El color morado simboliza luto y penitencia, mientras que otros colores representan diferentes aspectos de la fe cristiana. Las primeras alfombras eran más sencillas y se elaboraban con materiales naturales disponibles en la región. Hoy en día, las alfombras son verdaderas obras de arte efímeras que adornan las calles por donde pasa la procesión.</p>
+            <img src="img/hemeroteca-alfombra-semana-santa.webp" alt="">
+            <img src="img/Navidad18.jpg" alt="">
+        </section>
+
+        <section class="seccion">
+            <h2>Significado y Origen de las Alfombras</h2>
+            <p>Las alfombras de aserrín tienen un profundo significado religioso y cultural. Se elaboran con aserrín teñido de colores vibrantes, flores, frutas y otros materiales orgánicos. Los diseños representan escenas bíblicas, símbolos religiosos y motivos florales. El color morado simboliza luto y penitencia, mientras que otros colores representan diferentes aspectos de la fe cristiana. Las primeras alfombras eran más sencillas y se elaboraban con materiales naturales disponibles en la región. Hoy en día, las alfombras son verdaderas obras de arte efímeras que adornan las calles por donde pasa la procesión.</p>
+            <p>En sus inicios, las alfombras eran elaboradas por miembros de la comunidad y feligreses, quienes dedicaban tiempo y esfuerzo a crear estas obras de arte efímeras. Después de que la procesión pasaba, las alfombras eran barridas o recogidas por voluntarios de la comunidad. En años más recientes, la municipalidad ha comenzado a encargarse de la limpieza de las calles después de las procesiones.</p>
+            <img src="img/Lugares-para-ver-alfombras-en-el-Centro-Historico-de-Guatemala.webp" alt="">
+        </section>
+
+        <section class="seccion">
+            <h2>Marchas Más Representativas</h2>
+            <p>Algunas de las marchas más representativas y utilizadas en las iglesias de Guatemala incluyen "La Fosa", "Mater Dolorosa", y "Cruzados de Cristo". Estas marchas evocan sentimientos de luto, reflexión y esperanza, acompañando a las imágenes religiosas en su recorrido por las calles.</p>
+            <img src="img/sddefault.jpg" alt="">
+        </section>
+
+        <section class="seccion">
+            <h2>Uso de Túnicas Personalizadas y Ejemplos de Imágenes</h2>
+            <p>El uso de túnicas personalizadas para imágenes religiosas es una tradición arraigada en Guatemala, aunque no se puede precisar un año exacto de inicio. Ejemplos notables incluyen:</p>
+            <ul>
+                <li>Señor Sepultado de Santo Domingo (Cristo del Amor): Conocido por ser el primer seputado de guatemala y destacar por su túnica negra bordada en plata utiliza el viernes santo del año 2021.</li>
+                <li>Señor Sepultado de la Recoleccion: Destaca por no usar túnica, mostrando la imagen en su estado natural.</li>
+                <li>Sepultado del Calvario: Su túnica verde simboliza la esperanza, simbolizando la vida y la renovación, especialmente la esperanza en la resurrección de Cristo.</li>
+                <li>Nazareno de Candelaria: Viste una túnica que Miguel Ángel Asturias le regaló, con bordados de oro.</li>
+                <li>Nazareno, Jesús del Consuelo (La Recoleccion): Su túnica es un manto de terciopelo morado, un color penitencial, con bordados elaborados en hilo de oro, pedrería y orfebrería, que buscan transmitir misticismo y santidad.</li>
+            </ul>
+            <p>Estas túnicas son elaboradas por artesanos especializados y reflejan la devoción y el fervor de la comunidad. El capirote simboliza penitencia y humildad, mientras que los guantes representan respeto y reverencia.</p>
+            <img src="img/1649364274838.webp" alt="">
+            <img src="img/hq720.jpg" alt="">
+            <img src="img/dsc8093.jpg" alt="">
+            <img src="img/Logo-Centenario-de-Consagración-de-Jesús-de-Candelaria-2017.jpg" alt="">
+        </section>
+
+        <section class="seccion">
+           <h2>Procesiones de velaion y Extraordinarias de Consagración</h2>
+            <!-- Introducción general -->
+            <p>Las procesiones son manifestaciones de devoción popular. Se clasifican en tres tipos principales: Velación, Veneración y Extraordinarias de Consagración.</p>
+            <!-- Procesiones de Velación y Veneración -->
+            <h3>Procesiones de Velación y Veneración</h3>
+            <ul>
+              <li><strong>Propósito:</strong> Son actos religiosos públicos y solemnes en los que las imágenes de santos y deidades son llevadas en un desfile para conmemorar eventos religiosos importantes.</li>
+              <li><strong>Características:</strong>
+                <ul>
+                  <li>Se caracterizan por su solemnidad y el recorrido de los fieles por un lugar establecido.</li>
+                  <li>Acompañamiento musical, como marchas fúnebres.</li>
+                  <li>Incluyen elementos como alfombras de aserrín y un gran número de devotos.</li>
+                  <li>Ejemplo: Las procesiones de Semana Santa, que conmemoran la Pasión, Muerte y Resurrección de Cristo.</li>
+                </ul>
+              </li>
+              <li><strong>Diferencias sutiles:</strong> Aunque ambas son formas de celebración religiosa, la veneración enfatiza un mayor respeto y reverencia hacia la imagen o santo que se procesiona.</li>
+            </ul>
+            <!-- Procesiones Extraordinarias de Consagración -->
+            <h3>Procesiones Extraordinarias de Consagración</h3>
+            <ul>
+              <li><strong>Propósito:</strong> Son procesiones excepcionales vinculadas a eventos muy significativos, como la consagración de un nuevo templo o la dedicación de una imagen a la devoción pública.</li>
+              <li><strong>Características:</strong>
+                <ul>
+                  <li>Se distinguen por su carácter extraordinario y no se realizan anualmente.</li>
+                  <li>Suelen ser más solemnes y festivas que las procesiones regulares.</li>
+                  <li>Conmemoran un evento de consagración o dedicación de un templo.</li>
+                   <img src="https://jesusenguatemala.com/wp-content/uploads/2014/09/afc8890.jpg" alt="">
+                   <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7GfVcKKu_fFg4rqwoNy1G7ugvVxJRXA7aT9AikuFDvBGixoIqiaShSS48SirSQLipAdqye3JvrK4HZwPVW844v2c8BsUBt9mhtaLlEXhWYBroJH_lnm7qZ11ERKsJdvcKJ7mQZEAI0HWT/s1600/DSC_0334.jpg" alt="">
+                </ul>
+              </li>
+            </ul>
+        </section>
+
+    </div>
+
+    </script>
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página Principal</title>
+    <style>
+        /* Estilos para el botón */
+        .boton-comentarios {
+            display: inline-block;
+            padding: 12px 24px;
+            font-size: 18px;
+            font-weight: bold;
+            text-align: center;
+            text-decoration: none;
+            color: #fff;
+            background-color: #8c00ff; /* Azul */
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .boton-comentarios:hover {
+            background-color: #eb0fff; /* Azul más oscuro al pasar el mouse */
+        }
+    </style>
+</head>
+<body>
+    <!-- Botón de Comentarios -->
+    <a href="destino2.html" class="boton-comentarios">Comentarios</a>
+    <a href="santodo.html" class="boton-comentarios">Santo-Entierro-Santo-Domingo-1</a>
+</body>
+    
+
+</body>
+
+ 
+</style>
+</head>
+<body>
+</html>

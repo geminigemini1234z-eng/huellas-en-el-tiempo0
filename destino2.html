@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <!-- Ajuste para evitar zoom incómodo en móviles -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Comentarios</title>
+  <style>
+    body {
+      background-image: url('img/procesiones_antiguas02.webp');
+      background-size: cover;
+      background-position: center;
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 130px;
+      background-repeat: no-repeat;
+    }
+
+    .seccion-comentarios {
+      margin-top: 20px;
+      padding: 20px;
+      border: 1px solid #ccc;
+      border-radius: 10px;
+      background-color: rgba(255, 255, 255, 0.85);
+      max-width: 700px;
+      margin-left: auto;
+      margin-right: auto;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    }
+
+    h2 {
+      text-align: center;
+      color: #333;
+    }
+
+    .formulario-comentario label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: bold;
+      color: #444;
+    }
+
+    .formulario-comentario input,
+    .formulario-comentario textarea {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      resize: vertical;
+      font-size: 16px;
+    }
+
+    .formulario-comentario button {
+      width: 100%;
+      padding: 12px;
+      font-size: 18px;
+      background-color: #28a745;
+      color: #fff;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+      margin-top: 10px;
+    }
+
+    .formulario-comentario button:hover {
+      background-color: #1e7e34;
+    }
+
+    .comentario {
+      margin-bottom: 15px;
+      padding: 10px;
+      border: 1px solid #ddd;
+      border-radius: 5px;
+      background-color: #fff;
+      word-wrap: break-word;
+    }
+
+    .comentario .autor {
+      font-weight: bold;
+      margin-bottom: 5px;
+    }
+
+    .comentario .fecha {
+      font-size: 0.8em;
+      color: #777;
+    }
+
+    .boton-musica {
+      background: linear-gradient(145deg, #800080, #e70bca);
+      color: white;
+      border: none;
+      padding: 12px 25px;
+      font-size: 18px;
+      border-radius: 30px;
+      cursor: pointer;
+      transition: 0.3s ease;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+      display: block;
+      margin: 30px auto;
+      width: auto;
+      max-width: 300px;
+    }
+
+    .boton-musica:hover {
+      background: linear-gradient(145deg, #a020f0, #dc08f0);
+      transform: scale(1.05);
+    }
+
+    audio {
+      display: none; /* ocultamos el reproductor nativo */
+    }
+
+    /* 📱 Adaptación para pantallas pequeñas (celulares) */
+    @media (max-width: 768px) {
+      body {
+        padding: 20px;
+        background-position: center;
+        /* Imagen de fondo optimizada para móviles (puedes crear esta imagen) */
+        background-image: url('img/procesiones_antiguas02_mobile.webp');
+      }
+
+      .seccion-comentarios {
+        padding: 15px;
+        width: 100%;
+        max-width: none;
+      }
+
+      .formulario-comentario button {
+        font-size: 16px;
+        padding: 10px;
+      }
+
+      .boton-musica {
+        width: 90%;
+        font-size: 16px;
+        padding: 10px;
+        max-width: none;
+      }
+    }
+
+    @media (max-width: 480px) {
+      body {
+        padding: 10px;
+      }
+
+      h2 {
+        font-size: 1.2em;
+      }
+
+      .formulario-comentario input,
+      .formulario-comentario textarea {
+        font-size: 14px;
+      }
+
+      .boton-musica {
+        font-size: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <section class="seccion-comentarios">
+    <h2>Deja tu comentario</h2>
+    <div class="formulario-comentario">
+      <label for="nombre">Nombre:</label>
+      <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre...">
+
+      <label for="comentario">Comentario:</label>
+      <textarea id="comentario" name="comentario" rows="4" placeholder="Escribe tu comentario..."></textarea>
+
+      <button onclick="agregarComentario()">Enviar Comentario</button>
+    </div>
+
+    <h2>Comentarios Anteriores</h2>
+    <div id="lista-comentarios"></div>
+  </section>
+
+  <audio id="musica" src="music/InShot_20260102_215920380.mp3" autoplay></audio>
+  <button class="boton-musica" id="botonMusica">▶ Reproducir Marcha</button>
+
+  <script>
+    function agregarComentario() {
+      var nombre = document.getElementById('nombre').value.trim();
+      var comentario = document.getElementById('comentario').value.trim();
+
+      if (nombre && comentario) {
+        var nuevoComentario = document.createElement('div');
+        nuevoComentario.classList.add('comentario');
+        nuevoComentario.innerHTML = `
+          <div class="autor">${nombre}</div>
+          <div class="fecha">Ahora mismo</div>
+          <div class="contenido">${comentario}</div>
+        `;
+        document.getElementById('lista-comentarios').appendChild(nuevoComentario);
+        document.getElementById('nombre').value = '';
+        document.getElementById('comentario').value = '';
+        guardarComentario(nombre, comentario);
+      } else {
+        alert('Por favor, completa todos los campos.');
+      }
+    }
+
+    function guardarComentario(nombre, comentario) {
+      let comentarios = localStorage.getItem('comentarios') ? JSON.parse(localStorage.getItem('comentarios')) : [];
+      comentarios.push({ nombre: nombre, comentario: comentario });
+      localStorage.setItem('comentarios', JSON.stringify(comentarios));
+    }
+
+    function cargarComentarios() {
+      let comentarios = localStorage.getItem('comentarios') ? JSON.parse(localStorage.getItem('comentarios')) : [];
+      comentarios.forEach(function(c) {
+        var nuevoComentario = document.createElement('div');
+        nuevoComentario.classList.add('comentario');
+        nuevoComentario.innerHTML = `
+          <div class="autor">${c.nombre}</div>
+          <div class="fecha">Guardado anteriormente</div>
+          <div class="contenido">${c.comentario}</div>
+        `;
+        document.getElementById('lista-comentarios').appendChild(nuevoComentario);
+      });
+    }
+
+    window.onload = cargarComentarios;
+
+    // 🎵 Control del botón de música
+    const boton = document.getElementById('botonMusica');
+    const musica = document.getElementById('musica');
+    let reproduciendo = false;
+
+    boton.addEventListener('click', () => {
+      if (!reproduciendo) {
+        musica.play();
+        boton.textContent = '⏸ Pausar Marcha';
+        reproduciendo = true;
+      } else {
+        musica.pause();
+        boton.textContent = '▶ Reproducir Marcha';
+        reproduciendo = false;
+      }
+    });
+  </script>
+</body>
+</html>
